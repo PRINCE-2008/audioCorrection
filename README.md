@@ -1,4 +1,4 @@
-# Corrupted Audio Recovery Report
+# Corrupted Audio Recovery 
 
 ## Overview
 This project recovers a clean speech-like signal from `corrupted.wav` using FFT-based analysis and progressive correction in four stages:
